@@ -1,0 +1,11 @@
+# Entorno virtual de Python (no se sube)
+.venv/
+venv/
+
+# Cachés de Python
+__pycache__/
+*.pyc
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
